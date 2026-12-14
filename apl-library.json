@@ -1,0 +1,20 @@
+{
+  "name": "redmail",
+  "package": "redmail",
+  "version": "1.0.0",
+  "title": "مكتبة redmail للغة APL",
+  "description": "مكتبة redmail للغة APL. كلمات عربية للغة APL تلف حزمة redmail.",
+  "entry": "redmail_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "redmail"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "redmail"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-redmail"
+}
